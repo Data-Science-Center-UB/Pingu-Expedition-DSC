@@ -1,2 +1,3 @@
-type	happiness level	cuteness
-baby penguin	10	10
+type	happiness level	cuteness observer
+baby penguin	10	10	Admin
+baby penguin	10	10	Anja
